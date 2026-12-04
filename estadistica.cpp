@@ -1,5 +1,5 @@
 
-#include "estadisticas.h"
+#include "estadistica.h"
 #include <iostream>
 #include <iomanip>
 
