@@ -20,5 +20,9 @@ struct Cliente
     int servicio;
     int tiempoEstimado;
 };
-
+// Captura y valida los datos de un cliente.
+bool capturar_cliente(Cliente* cliente);
+// Funciones de gestion de clientes.
+const char* nombre_servicio(int servicio);
+void mostrar_cliente(const Cliente* cliente);
 #endif
