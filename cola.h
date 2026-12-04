@@ -27,4 +27,9 @@ bool esta_vacia(const Cola* cola);
 
 bool esta_llena(const Cola* cola);
 
+bool registrar_cliente(Cola* cola, int* siguienteTurno);
+
+void mostrar_cola(const Cola* cola);
+
+void buscar_clientes(const Cola* cola);
 #endif
